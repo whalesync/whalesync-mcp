@@ -1,0 +1,20 @@
+{
+  "name": "whalesync",
+  "displayName": "Whalesync",
+  "description": "Build and run Whalesync syncs, Live Exports, and workflows: connect apps, map fields, fix issues.",
+  "version": "1.4.0",
+  "logo": "assets/logo-padded.svg",
+  "author": {
+    "name": "Whalesync",
+    "url": "https://www.whalesync.com"
+  },
+  "homepage": "https://www.whalesync.com",
+  "repository": "https://github.com/whalesync/whalesync-mcp",
+  "license": "MIT",
+  "keywords": ["sync", "airtable", "webflow", "hubspot", "notion", "postgres", "workflows", "mcp"],
+  "suggestedPrompts": [
+    "Set up a two-way sync between my Airtable base and my Webflow site",
+    "Why isn't this record syncing?",
+    "Export my Shopify orders to Postgres every hour"
+  ]
+}

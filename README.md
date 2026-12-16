@@ -43,6 +43,18 @@ code --add-mcp '{"name":"whalesync","type":"http","url":"https://api.whalesync.c
 codex mcp add whalesync --url https://api.whalesync.com/mcp
 ```
 
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/whalesync/whalesync-mcp
+```
+
+**Antigravity**
+
+```bash
+agy plugin install https://github.com/whalesync/whalesync-mcp
+```
+
 **Claude (web, desktop, mobile)** — [install from the Claude directory](https://claude.ai/directory/whalesync) — click **Connect**.
 
 **ChatGPT** — in [Plugins](https://chatgpt.com/plugins), click **+** → **Add custom MCP server**, enter `https://api.whalesync.com/mcp` under Connection, and choose OAuth. [Full steps](https://docs.whalesync.com/api/mcp/setup#chatgpt).

@@ -1,0 +1,11 @@
+{
+  "name": "whalesync",
+  "version": "1.4.0",
+  "description": "Build and run Whalesync syncs, Live Exports, and workflows: connect apps, map fields, fix issues.",
+  "mcpServers": {
+    "whalesync": {
+      "type": "http",
+      "url": "https://api.whalesync.com/mcp"
+    }
+  }
+}
