@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "whalesync": {
+      "serverUrl": "https://api.whalesync.com/mcp"
+    }
+  }
+}
